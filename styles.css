@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.main-container {
+  width: 500px;
+  padding: 25px;
+  border-radius: 16px;
+  background: #ffffff;
+ 
+}
+
+.input-btn {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 14px 18px;
+  border: 3px solid #ddd;
+  border-radius: 30px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+
+}
+
+
+
+.input:focus {
+  border-color: #4f46e5;
+}
+
+#btn {
+  padding: 12px 22px;
+  border-radius: 15px;
+  font-size: 1rem;
+  border: none;
+  background-color: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background-color: #4338ca;
+}
+
+
+.container{
+  text-align: center;
+ margin-top: 10px;
+ font-size: 1.1rem;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.outer {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 45px;
+  border-radius: 12px;
+  gap: 60px;
+}
+
+
+.outer1{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-radius: 12px;
+  /* background: #f9fafb; */
+  gap: 60px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+}
+
+.forshow {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.outer span {
+  font-size: 1.1rem;
+  color: #000000;
+}
+
+.main-btn {
+  display: flex;
+  gap: 8px;
+}
+#remove {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  width: 80%;
+}
+
+#edit {
+  padding: 6px 18px;
+  border-radius: 20px;
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 16px;
+}
+
+#remove:hover {
+  background: #dc2626;
+}
